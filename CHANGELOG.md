@@ -103,7 +103,7 @@ All notable changes to the LaunchDarkly Client-Side SDK for Node.js will be docu
 ## [3.0.0] - 2023-01-12
 The latest version of this SDK supports LaunchDarkly's new custom contexts feature. Contexts are an evolution of a previously-existing concept, "users." Contexts let you create targeting rules for feature flags based on a variety of different information, including attributes pertaining to users, organizations, devices, and more. You can even combine contexts to create "multi-contexts." 
 
-For detailed information about this version, please refer to the list below. For information on how to upgrade from the previous version, please read the [migration guide](https://docs.launchdarkly.com/sdk/client-side/node-js/migration-2-to-3).
+For detailed information about this version, please refer to the list below. For information on how to upgrade from the previous version, please read the [migration guide](https://launchdarkly.com/docs/sdk/client-side/node-js/migration-2-to-3?utm_source=github&utm_medium=sdk_changelog&utm_campaign=devrel&utm_term=node_client_sdk&utm_content=node_client_sdk_changelog).
 
 ### Added:
 - The types `LDContext`, `LDSingleKindContext`, and `LDMultiKindContext` define the new "context" model.
@@ -171,9 +171,9 @@ For detailed information about this version, please refer to the list below. For
 ## [2.0.0] - 2022-01-26
 This major version release is for updating Node.js compatibility, simplifying the SDK's dependencies, and removing deprecated names.
 
-Except for the dependency changes described below which may require minor changes in your build, and a minor new logging feature, usage of the SDK has not changed in this release. For more details about changes that may be necessary, see the [1.x to 2.0 migration guide](https://docs.launchdarkly.com/sdk/client-side/node-js/migration-1-to-2).
+Except for the dependency changes described below which may require minor changes in your build, and a minor new logging feature, usage of the SDK has not changed in this release. For more details about changes that may be necessary, see the [1.x to 2.0 migration guide](https://launchdarkly.com/docs/sdk/client-side/node-js/migration-1-to-2?utm_source=github&utm_medium=sdk_changelog&utm_campaign=devrel&utm_term=node_client_sdk&utm_content=node_client_sdk_changelog).
 
-Dropping support for obsolete Node.js versions makes it easier to maintain the SDK and keep its dependencies up to date. See LaunchDarkly's [End of Life Policy](https://launchdarkly.com/policies/end-of-life-policy/) regarding platform version support.
+Dropping support for obsolete Node.js versions makes it easier to maintain the SDK and keep its dependencies up to date. See LaunchDarkly's [End of Life Policy](https://launchdarkly.com/policies/end-of-life-policy/?utm_source=github&utm_medium=sdk_changelog&utm_campaign=devrel&utm_term=node_client_sdk&utm_content=node_client_sdk_changelog) regarding platform version support.
 
 Simplifying dependencies reduces the size of the SDK bundle, as well as reducing potential compatibility problems and vulnerabilities.
 
@@ -196,8 +196,8 @@ Simplifying dependencies reduces the size of the SDK bundle, as well as reducing
 
 ## [1.5.2] - 2021-06-10
 ### Fixed:
-- Events for the [LaunchDarkly debugger](https://docs.launchdarkly.com/home/flags/debugger) are now properly pre-processed to omit private user attributes, as well as enforce only expected top level attributes are sent.
-- Events for the [LaunchDarkly debugger](https://docs.launchdarkly.com/home/flags/debugger) now include the index of the variation responsible for the evaluation result.
+- Events for the [LaunchDarkly debugger](https://launchdarkly.com/docs/home/releases/live-events?utm_source=github&utm_medium=sdk_changelog&utm_campaign=devrel&utm_term=node_client_sdk&utm_content=node_client_sdk_changelog) are now properly pre-processed to omit private user attributes, as well as enforce only expected top level attributes are sent.
+- Events for the [LaunchDarkly debugger](https://launchdarkly.com/docs/home/releases/live-events?utm_source=github&utm_medium=sdk_changelog&utm_campaign=devrel&utm_term=node_client_sdk&utm_content=node_client_sdk_changelog) now include the index of the variation responsible for the evaluation result.
 - Updated transitive dependency on the package `url-parse` due to a [vulnerability warning](https://github.com/advisories/GHSA-9m6j-fcg5-2442).
 
 ## [1.5.1] - 2021-04-01
